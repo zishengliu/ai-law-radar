@@ -4,9 +4,9 @@
 
 ## 在线地址
 
-- 网页：https://zishengliu.github.io/ai-law-radar/
-- GitHub 仓库：https://github.com/zishengliu/ai-law-radar
-- 个人主页：https://zishengliu.github.io/personal-portfolio/
+- 网页：https://chielax-dev.github.io/ai-law-radar/
+- GitHub 仓库：https://github.com/Chielax-dev/ai-law-radar
+- 个人主页：https://chielax-dev.github.io/personal-portfolio/
 
 ## 功能
 - 响应式网页仪表盘，支持关键词搜索、主题筛选、时间/优先级排序。
